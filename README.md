@@ -1,0 +1,2 @@
+# MAJE.LUA
+Just chilling 
